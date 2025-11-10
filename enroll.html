@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enroll Now - Basewood Consults Uganda Limited</title>
+    <meta name="description" content="Start your journey with Basewood Consults. Complete enrollment form for our executive education and professional development programs.">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/global.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    
+    <style>
+        .step-indicator {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 40px;
+        }
+        
+        .step {
+            display: flex;
+            align-items: center;
+            position: relative;
+        }
+        
+        .step-number {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: #e9ecef;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+            margin-right: 10px;
+            transition: all 0.3s ease;
+        }
+        
+        .step.active .step-number {
+            background: var(--color-accent);
+            color: white;
+        }
+        
+        .step.completed .step-number {
+            background: #28a745;
+            color: white;
+        }
+        
+        .step-line {
+            width: 100px;
+            height: 2px;
+            background: #e9ecef;
+            margin: 0 20px;
+        }
+        
+        .step.completed .step-line {
+            background: #28a745;
+        }
+        
+        .form-step {
+            display: none;
+        }
+        
+        .form-step.active {
+            display: block;
+        }
+        
+        .consultation-banner {
+            background: var(--color-gradient);
+            border-radius: var(--radius);
+            padding: 30px;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+    </style>
+</head>
+<body>
+ <!-- Updated Header & Navigation -->
+<header class="header">
+    <div class="container">
+        <nav class="nav">
+            <div class="logo">
+                <img src="assets/images/logo.jpg" alt="Basewood Consults Uganda Limited">
+            </div>
+            <ul class="menu d-none d-lg-flex">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="qualifications.html">Qualifications</a></li>
+                <li><a href="news.html">News & Insights</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="enroll.html" class="btn btn-primary btn-sm">Enroll Now</a></li>
+            </ul>
+            <button id="menu-toggle" class="d-lg-none" type="button" aria-label="Toggle navigation">
+                <!-- Hamburger icon will be inserted by JavaScript -->
+            </button>
+        </nav>
+    </div>
+</header>
+
+<!-- Mobile Menu -->
+<div id="mobile-menu" class="d-lg-none">
+    <div class="container">
+        <a href="index.html" class="mobile-menu-link">Home</a>
+        <a href="about.html" class="mobile-menu-link">About</a>
+        <a href="qualifications.html" class="mobile-menu-link">Qualifications</a>
+        <a href="news.html" class="mobile-menu-link">News & Insights</a>
+        <a href="events.html" class="mobile-menu-link">Events</a>
+        <a href="contact.html" class="mobile-menu-link">Contact</a>
+        <a href="enroll.html" class="btn btn-primary">Enroll Now</a>
+    </div>
+</div>
+
+    <!-- Page Header -->
+    <section class="section-sm" style="background: var(--color-gradient); padding-top: 120px;">
+        <div class="container">
+            <div class="row justify-content-center text-center">
+                <div class="col-lg-8">
+                    <h1 class="fade-in">Begin Your Transformation</h1>
+                    <p class="lead fade-in text-muted">Start your enrollment process and join our community of successful professionals</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Consultation Banner -->
+    <section class="section-sm">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="consultation-banner fade-in">
+                        <h4>Need Guidance? Schedule a Free Consultation</h4>
+                        <p class="mb-3">Speak with our education consultants to find the perfect program for your career goals.</p>
+                        <a href="contact.html?consultation=true" class="btn btn-secondary">Request Consultation Call</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enrollment Form -->
+    <section class="section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <!-- Step Indicator -->
+                    <div class="step-indicator fade-in">
+                        <div class="step active" data-step="1">
+                            <div class="step-number">1</div>
+                            <span>Personal Details</span>
+                        </div>
+                        <div class="step-line"></div>
+                        <div class="step" data-step="2">
+                            <div class="step-number">2</div>
+                            <span>Program Selection</span>
+                        </div>
+                        <div class="step-line"></div>
+                        <div class="step" data-step="3">
+                            <div class="step-number">3</div>
+                            <span>Review & Submit</span>
+                        </div>
+                    </div>
+
+                    <!-- Enrollment Form -->
+                    <form id="enrollment-form" class="fade-in" data-validate>
+                        <!-- Step 1: Personal Details -->
+                        <div class="form-step active" data-step="1">
+                            <div class="card">
+                                <div class="card-body" style="padding: 40px;">
+                                    <h3 class="mb-4">Personal Information</h3>
+                                    
+                                    <div class="row g-3">
+                                        <div class="col-md-6">
+                                            <div class="form-group">
+                                                <label class="form-label" for="firstName">First Name *</label>
+                                                <input type="text" id="firstName" name="firstName" class="form-input" required>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <div class="form-group">
+                                                <label class="form-label" for="lastName">Last Name *</label>
+                                                <input type="text" id="lastName" name="lastName" class="form-input" required>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <div class="form-group">
+                                                <label class="form-label" for="email">Email Address *</label>
+                                                <input type="email" id="email" name="email" class="form-input" required>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <div class="form-group">
+                                                <label class="form-label" for="phone">Phone Number *</label>
+                                                <input type="tel" id="phone" name="phone" class="form-input" required>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <div class="form-group">
+                                                <label class="form-label" for="country">Country *</label>
+                                                <select id="country" name="country" class="form-input form-select" required>
+                                                    <option value="">Select your country</option>
+                                                    <option value="Uganda">Uganda</option>
+                                                    <option value="Kenya">Kenya</option>
+                                                    <option value="Tanzania">Tanzania</option>
+                                                    <option value="Rwanda">Rwanda</option>
+                                                    <option value="South Sudan">South Sudan</option>
+                                                    <option value="Other">Other</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <div class="form-group">
+                                                <label class="form-label" for="city">City *</label>
+                                                <input type="text" id="city" name="city" class="form-input" required>
+                                            </div>
+                                        </div>
+                                        <div class="col-12">
+                                            <div class="form-group">
+                                                <label class="form-label" for="currentPosition">Current Job Title/Position</label>
+                                                <input type="text" id="currentPosition" name="currentPosition" class="form-input">
+                                            </div>
+                                        </div>
+                                        <div class="col-12">
+                                            <div class="form-group">
+                                                <label class="form-label" for="organization">Current Organization</label>
+                                                <input type="text" id="organization" name="organization" class="form-input">
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <div class="form-group">
+                                                <label class="form-label" for="experience">Years of Experience *</label>
+                                                <select id="experience" name="experience" class="form-input form-select" required>
+                                                    <option value="">Select experience level</option>
+                                                    <option value="0-2">0-2 years</option>
+                                                    <option value="3-5">3-5 years</option>
+                                                    <option value="6-10">6-10 years</option>
+                                                    <option value="11-15">11-15 years</option>
+                                                    <option value="15+">15+ years</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <div class="form-group">
+                                                <label class="form-label" for="education">Highest Education Level *</label>
+                                                <select id="education" name="education" class="form-input form-select" required>
+                                                    <option value="">Select education level</option>
+                                                    <option value="Certificate">Certificate</option>
+                                                    <option value="Diploma">Diploma</option>
+                                                    <option value="Bachelor's">Bachelor's Degree</option>
+                                                    <option value="Master's">Master's Degree</option>
+                                                    <option value="PhD">PhD/Doctorate</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="text-end mt-4">
+                                        <button type="button" class="btn btn-primary" onclick="nextStep()">Next Step</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Step 2: Program Selection -->
+                        <div class="form-step" data-step="2">
+                            <div class="card">
+                                <div class="card-body" style="padding: 40px;">
+                                    <h3 class="mb-4">Program Selection</h3>
+                                    
+                                    <div class="form-group">
+                                        <label class="form-label">Program Category *</label>
+                                        <div class="row g-3">
+                                            <div class="col-md-4">
+                                                <div class="card program-option" style="cursor: pointer; border: 2px solid #e9ecef;" onclick="selectProgramCategory('executive')">
+                                                    <div class="card-body text-center">
+                                                        <div style="font-size: 2rem; color: var(--color-accent); margin-bottom: 10px;">🎯</div>
+                                                        <h5>Executive Education</h5>
+                                                        <p class="small text-muted">For senior professionals and executives</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-4">
+                                                <div class="card program-option" style="cursor: pointer; border: 2px solid #e9ecef;" onclick="selectProgramCategory('certificates')">
+                                                    <div class="card-body text-center">
+                                                        <div style="font-size: 2rem; color: var(--color-accent); margin-bottom: 10px;">📜</div>
+                                                        <h5>Professional Certificates</h5>
+                                                        <p class="small text-muted">Industry-recognized certifications</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-4">
+                                                <div class="card program-option" style="cursor: pointer; border: 2px solid #e9ecef;" onclick="selectProgramCategory('corporate')">
+                                                    <div class="card-body text-center">
+                                                        <div style="font-size: 2rem; color: var(--color-accent); margin-bottom: 10px;">🏢</div>
+                                                        <h5>Corporate Training</h5>
+                                                        <p class="small text-muted">Customized organizational programs</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <input type="hidden" id="programCategory" name="programCategory" required>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label class="form-label" for="specificProgram">Specific Program *</label>
+                                        <select id="specificProgram" name="specificProgram" class="form-input form-select" required>
+                                            <option value="">Select a program category first</option>
+                                        </select>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label class="form-label" for="preferredFormat">Preferred Learning Format *</label>
+                                        <select id="preferredFormat" name="preferredFormat" class="form-input form-select" required>
+                                            <option value="">Select learning format</option>
+                                            <option value="Online">Online</option>
+                                            <option value="In-person">In-person</option>
+                                            <option value="Blended">Blended (Online + In-person)</option>
+                                            <option value="Executive">Executive (Weekends/Evenings)</option>
+                                        </select>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label class="form-label" for="startDate">Preferred Start Date</label>
+                                        <select id="startDate" name="startDate" class="form-input form-select">
+                                            <option value="">Select preferred start date</option>
+                                            <option value="January 2025">January 2025</option>
+                                            <option value="February 2025">February 2025</option>
+                                            <option value="March 2025">March 2025</option>
+                                            <option value="April 2025">April 2025</option>
+                                            <option value="May 2025">May 2025</option>
+                                            <option value="June 2025">June 2025</option>
+                                        </select>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label class="form-label" for="motivation">Why are you interested in this program? *</label>
+                                        <textarea id="motivation" name="motivation" class="form-input form-textarea" rows="4" required placeholder="Tell us about your career goals and how this program will help you achieve them..."></textarea>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label class="form-label" for="hearAboutUs">How did you hear about us?</label>
+                                        <select id="hearAboutUs" name="hearAboutUs" class="form-input form-select">
+                                            <option value="">Select an option</option>
+                                            <option value="Google Search">Google Search</option>
+                                            <option value="Social Media">Social Media</option>
+                                            <option value="Referral">Referral from friend/colleague</option>
+                                            <option value="Professional Network">Professional Network</option>
+                                            <option value="Advertisement">Advertisement</option>
+                                            <option value="Website">Our Website</option>
+                                            <option value="Event">Event/Workshop</option>
+                                            <option value="Other">Other</option>
+                                        </select>
+                                    </div>
+                                    
+                                    <div class="d-flex justify-content-between mt-4">
+                                        <button type="button" class="btn btn-secondary" onclick="previousStep()">Previous</button>
+                                        <button type="button" class="btn btn-primary" onclick="nextStep()">Review Application</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Step 3: Review & Submit -->
+                        <div class="form-step" data-step="3">
+                            <div class="card">
+                                <div class="card-body" style="padding: 40px;">
+                                    <h3 class="mb-4">Review Your Application</h3>
+                                    
+                                    <div id="application-review">
+                                        <!-- Review content will be populated by JavaScript -->
+                                    </div>
+
+                                    <div class="form-group">
+                                        <div class="form-check">
+                                            <input type="checkbox" id="terms" name="terms" class="form-check-input" required>
+                                            <label class="form-check-label" for="terms">
+                                                I agree to the <a href="#" class="text-accent">Terms and Conditions</a> and <a href="#" class="text-accent">Privacy Policy</a> *
+                                            </label>
+                                        </div>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <div class="form-check">
+                                            <input type="checkbox" id="newsletter" name="newsletter" class="form-check-input">
+                                            <label class="form-check-label" for="newsletter">
+                                                Subscribe to our newsletter for program updates and career insights
+                                            </label>
+                                        </div>
+                                    </div>
+
+                                    <div class="alert" style="background: var(--color-gradient); border: 1px solid var(--color-accent); border-radius: var(--radius); padding: 20px;">
+                                        <h5 style="color: var(--color-accent);">Next Steps</h5>
+                                        <p class="mb-0">After submitting your application, you will receive:</p>
+                                        <ul class="mt-2 mb-0">
+                                            <li>Email confirmation within 24 hours</li>
+                                            <li>Program advisor consultation call</li>
+                                            <li>Detailed program information package</li>
+                                            <li>Payment and enrollment instructions</li>
+                                        </ul>
+                                    </div>
+                                    
+                                    <div class="d-flex justify-content-between mt-4">
+                                        <button type="button" class="btn btn-secondary" onclick="previousStep()">Previous</button>
+                                        <button type="submit" class="btn btn-primary btn-lg">Submit Application</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Additional Support Section -->
+    <section class="section" style="background: var(--color-surface);">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="text-center">
+                        <h3 class="fade-in">Need Help with Your Application?</h3>
+                        <p class="fade-in text-muted mb-4">Our enrollment advisors are here to assist you every step of the way.</p>
+                        <div class="row g-3">
+                            <div class="col-md-4">
+                                <div class="fade-in">
+                                    <div style="font-size: 2rem; color: var(--color-accent); margin-bottom: 10px;">📞</div>
+                                    <h5>Call Us</h5>
+                                    <p class="text-muted">+256 772 509 108</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="fade-in">
+                                    <div style="font-size: 2rem; color: var(--color-accent); margin-bottom: 10px;">✉️</div>
+                                    <h5>Email Us</h5>
+                                    <p class="text-muted">admissions@basewoodconsults.com</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="fade-in">
+                                    <div style="font-size: 2rem; color: var(--color-accent); margin-bottom: 10px;">💬</div>
+                                    <h5>Live Chat</h5>
+                                    <p class="text-muted">Available 9 AM - 6 PM EAT</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer style="background: var(--color-surface); padding: 60px 0 30px; border-top: 1px solid #eee;">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <img src="assets/images/Basewoodlogo.png" alt="Basewood Consults" style="height: 40px; margin-bottom: 20px;">
+                    <p class="text-muted">Developing leaders for the future of work through world-class professional education and training.</p>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <h5>Quick Links</h5>
+                    <ul style="list-style: none; padding: 0;">
+                        <li><a href="about.html" class="text-muted">About Us</a></li>
+                        <li><a href="qualifications.html" class="text-muted">Programs</a></li>
+                        <li><a href="events.html" class="text-muted">Events</a></li>
+                        <li><a href="contact.html" class="text-muted">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <h5>Programs</h5>
+                    <ul style="list-style: none; padding: 0;">
+                        <li><a href="qualifications.html#executive" class="text-muted">Executive Education</a></li>
+                        <li><a href="qualifications.html#certificates" class="text-muted">Professional Certificates</a></li>
+                        <li><a href="qualifications.html#corporate" class="text-muted">Corporate Training</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <h5>Contact Info</h5>
+                    <p class="text-muted">
+                        <strong>Phone:</strong> +256 772 509 108<br>
+                        <strong>Email:</strong> info@basewoodconsults.com<br>
+                        <strong>Address:</strong> Kampala, Uganda
+                    </p>
+                </div>
+            </div>
+            <hr style="margin: 40px 0 20px;">
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="text-muted mb-0">&copy; 2024 Basewood Consults Uganda Limited. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="text-muted me-3">Privacy Policy</a>
+                    <a href="#" class="text-muted">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Widgets -->
+    <div class="float-area">
+        <button id="chatbot-btn" class="float-btn chatbot" aria-label="AI Assistant" title="Chat with our AI Assistant">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2C6.48 2 2 6.48 2 12c0 1.54.36 2.98.97 4.29L1 23l6.71-1.97C9.02 21.64 10.46 22 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2zm-1 15h-2v-2h2v2zm0-4h-2V9h2v4z"/>
+            </svg>
+        </button>
+        <button id="whatsapp-btn" class="float-btn whatsapp" aria-label="WhatsApp Contact" title="Contact us on WhatsApp">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.891 3.688"/>
+            </svg>
+        </button>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="assets/js/global.js"></script>
+    
+    <!-- Enrollment Form JavaScript -->
+    <script>
+        let currentStep = 1;
+        const totalSteps = 3;
+
+        // Program data
+        const programData = {
+            executive: [
+                'Strategic Leadership Excellence',
+                'Executive MBA Program',
+                'Digital Transformation Leadership'
+            ],
+            certificates: [
+                'Project Management Professional',
+                'Digital Marketing Mastery',
+                'Business Data Analytics',
+                'Financial Analysis & Modeling',
+                'Strategic Human Resources',
+                'Supply Chain Excellence'
+            ],
+            corporate: [
+                'Leadership Development Program',
+                'Digital Skills Transformation',
+                'Sales Excellence Program'
+            ]
+        };
+
+        function selectProgramCategory(category) {
+            // Update visual selection
+            document.querySelectorAll('.program-option').forEach(option => {
+                option.style.borderColor = '#e9ecef';
+            });
+            event.currentTarget.style.borderColor = 'var(--color-accent)';
+
+            // Set hidden input value
+            document.getElementById('programCategory').value = category;
+
+            // Update specific program dropdown
+            const specificProgram = document.getElementById('specificProgram');
+            specificProgram.innerHTML = '<option value="">Select a specific program</option>';
+            
+            programData[category].forEach(program => {
+                const option = document.createElement('option');
+                option.value = program;
+                option.textContent = program;
+                specificProgram.appendChild(option);
+            });
+        }
+
+        function nextStep() {
+            if (validateCurrentStep()) {
+                if (currentStep < totalSteps) {
+                    currentStep++;
+                    updateStepDisplay();
+                    if (currentStep === 3) {
+                        populateReview();
+                    }
+                }
+            }
+        }
+
+        function previousStep() {
+            if (currentStep > 1) {
+                currentStep--;
+                updateStepDisplay();
+            }
+        }
+
+        function updateStepDisplay() {
+            // Update step indicators
+            document.querySelectorAll('.step').forEach((step, index) => {
+                const stepNumber = index + 1;
+                if (stepNumber < currentStep) {
+                    step.classList.add('completed');
+                    step.classList.remove('active');
+                } else if (stepNumber === currentStep) {
+                    step.classList.add('active');
+                    step.classList.remove('completed');
+                } else {
+                    step.classList.remove('active', 'completed');
+                }
+            });
+
+            // Update form steps
+            document.querySelectorAll('.form-step').forEach((step, index) => {
+                const stepNumber = index + 1;
+                if (stepNumber === currentStep) {
+                    step.classList.add('active');
+                } else {
+                    step.classList.remove('active');
+                }
+            });
+
+            // Scroll to top
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function validateCurrentStep() {
+            const currentFormStep = document.querySelector(`.form-step[data-step="${currentStep}"]`);
+            const requiredFields = currentFormStep.querySelectorAll('[required]');
+            let isValid = true;
+
+            requiredFields.forEach(field => {
+                if (!field.value.trim()) {
+                    field.style.borderColor = '#e74c3c';
+                    isValid = false;
+                } else {
+                    field.style.borderColor = '#E6E9E9';
+                }
+            });
+
+            if (!isValid) {
+                utils.showNotification('Please fill in all required fields', 'error');
+            }
+
+            return isValid;
+        }
+
+        function populateReview() {
+            const formData = new FormData(document.getElementById('enrollment-form'));
+            const reviewContainer = document.getElementById('application-review');
+
+            const reviewHTML = `
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <h5>Personal Information</h5>
+                        <div class="review-section">
+                            <p><strong>Name:</strong> ${formData.get('firstName')} ${formData.get('lastName')}</p>
+                            <p><strong>Email:</strong> ${formData.get('email')}</p>
+                            <p><strong>Phone:</strong> ${formData.get('phone')}</p>
+                            <p><strong>Location:</strong> ${formData.get('city')}, ${formData.get('country')}</p>
+                            <p><strong>Experience:</strong> ${formData.get('experience')}</p>
+                            <p><strong>Education:</strong> ${formData.get('education')}</p>
+                            ${formData.get('currentPosition') ? `<p><strong>Current Position:</strong> ${formData.get('currentPosition')}</p>` : ''}
+                            ${formData.get('organization') ? `<p><strong>Organization:</strong> ${formData.get('organization')}</p>` : ''}
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <h5>Program Selection</h5>
+                        <div class="review-section">
+                            <p><strong>Program:</strong> ${formData.get('specificProgram')}</p>
+                            <p><strong>Learning Format:</strong> ${formData.get('preferredFormat')}</p>
+                            ${formData.get('startDate') ? `<p><strong>Preferred Start:</strong> ${formData.get('startDate')}</p>` : ''}
+                            ${formData.get('hearAboutUs') ? `<p><strong>Heard about us:</strong> ${formData.get('hearAboutUs')}</p>` : ''}
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <h5>Motivation</h5>
+                        <div class="review-section">
+                            <p>${formData.get('motivation')}</p>
+                        </div>
+                    </div>
+                </div>
+            `;
+
+            reviewContainer.innerHTML = reviewHTML;
+        }
+
+        // Form submission
+        document.getElementById('enrollment-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            if (validateCurrentStep()) {
+                // Show success message
+                utils.showNotification('Application submitted successfully! You will receive a confirmation email shortly.', 'success');
+                
+                // Here you would typically send the data to your server
+                console.log('Form submitted:', new FormData(this));
+                
+                // Redirect to thank you page or show success state
+                setTimeout(() => {
+                    window.location.href = 'index.html';
+                }, 3000);
+            }
+        });
+
+        // URL parameter handling for pre-selecting programs
+        window.addEventListener('DOMContentLoaded', function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const program = urlParams.get('program');
+            
+            if (program) {
+                // Auto-select program based on URL parameter
+                let category = '';
+                for (const [cat, programs] of Object.entries(programData)) {
+                    if (programs.some(p => p.toLowerCase().includes(program.toLowerCase()))) {
+                        category = cat;
+                        break;
+                    }
+                }
+                
+                if (category) {
+                    setTimeout(() => {
+                        selectProgramCategory(category);
+                        // Auto-advance to step 2
+                        currentStep = 2;
+                        updateStepDisplay();
+                    }, 1000);
+                }
+            }
+        });
+    </script>
+</body>
+</html>

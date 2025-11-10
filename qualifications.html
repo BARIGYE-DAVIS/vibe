@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qualifications & Programs - Basewood Consults Uganda Limited</title>
+    <meta name="description" content="Explore our comprehensive range of executive education programs, professional certificates, and corporate training solutions.">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/global.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+</head>
+<body>
+<!-- Updated Header & Navigation -->
+<header class="header">
+    <div class="container">
+        <nav class="nav">
+            <div class="logo">
+                <img src="assets/images/logo.jpg" alt="Basewood Consults Uganda Limited">
+            </div>
+            <ul class="menu d-none d-lg-flex">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="qualifications.html">Qualifications</a></li>
+                <li><a href="news.html">News & Insights</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="enroll.html" class="btn btn-primary btn-sm">Enroll Now</a></li>
+            </ul>
+            <button id="menu-toggle" class="d-lg-none" type="button" aria-label="Toggle navigation">
+                <!-- Hamburger icon will be inserted by JavaScript -->
+            </button>
+        </nav>
+    </div>
+</header>
+
+<!-- Mobile Menu -->
+<div id="mobile-menu" class="d-lg-none">
+    <div class="container">
+        <a href="index.html" class="mobile-menu-link">Home</a>
+        <a href="about.html" class="mobile-menu-link">About</a>
+        <a href="qualifications.html" class="mobile-menu-link">Qualifications</a>
+        <a href="news.html" class="mobile-menu-link">News & Insights</a>
+        <a href="events.html" class="mobile-menu-link">Events</a>
+        <a href="contact.html" class="mobile-menu-link">Contact</a>
+        <a href="enroll.html" class="btn btn-primary">Enroll Now</a>
+    </div>
+</div>
+
+    <!-- Page Header -->
+    <section class="section-sm" style="background: var(--color-gradient); padding-top: 120px;">
+        <div class="container">
+            <div class="row justify-content-center text-center">
+                <div class="col-lg-8">
+                    <h1 class="fade-in">Qualifications & Programs</h1>
+                    <p class="lead fade-in text-muted">Comprehensive learning pathways designed for the modern professional</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Program Filter Section -->
+    <section class="section-sm">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="text-center mb-4">
+                        <div class="btn-group" role="group" aria-label="Program filters">
+                            <button type="button" class="btn btn-outline-primary active" data-filter="all">All Programs</button>
+                            <button type="button" class="btn btn-outline-primary" data-filter="executive">Executive</button>
+                            <button type="button" class="btn btn-outline-primary" data-filter="certificates">Certificates</button>
+                            <button type="button" class="btn btn-outline-primary" data-filter="corporate">Corporate</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Executive Education Programs -->
+    <section id="executive" class="section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 mb-5">
+                    <h2 class="fade-in">Executive Education Programs</h2>
+                    <p class="lead fade-in text-muted">Advanced leadership development for senior professionals</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card fade-in program-card" data-category="executive">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Strategic Leadership" class="card-img-top">
+                        <div class="card-body">
+                            <span class="badge" style="background: var(--color-accent); color: white; margin-bottom: 10px;">Executive</span>
+                            <h4 class="card-title">Strategic Leadership Excellence</h4>
+                            <p class="card-meta">12 months • Executive Format • Weekend Classes</p>
+                            <p class="card-text">Comprehensive program for C-suite executives focusing on strategic thinking, organizational transformation, and global leadership.</p>
+                            <div class="mt-3">
+                                <strong style="color: var(--color-accent);">Key Features:</strong>
+                                <ul class="small text-muted mt-2">
+                                    <li>Executive coaching sessions</li>
+                                    <li>International study tours</li>
+                                    <li>Peer learning networks</li>
+                                </ul>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center mt-4">
+                                <span class="text-muted small">Starting: January 2025</span>
+                                <a href="enroll.html?program=strategic-leadership" class="card-cta">Enroll Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="card fade-in program-card" data-category="executive">
+                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Executive MBA" class="card-img-top">
+                        <div class="card-body">
+                            <span class="badge" style="background: var(--color-accent); color: white; margin-bottom: 10px;">Executive</span>
+                            <h4 class="card-title">Executive MBA Program</h4>
+                            <p class="card-meta">18 months • Executive Format • Monthly Residentials</p>
+                            <p class="card-text">Internationally accredited Executive MBA designed for working professionals with 10+ years experience.</p>
+                            <div class="mt-3">
+                                <strong style="color: var(--color-accent);">Key Features:</strong>
+                                <ul class="small text-muted mt-2">
+                                    <li>Global faculty and curriculum</li>
+                                    <li>International residentials</li>
+                                    <li>Capstone consulting project</li>
+                                </ul>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center mt-4">
+                                <span class="text-muted small">Starting: March 2025</span>
+                                <a href="enroll.html?program=executive-mba" class="card-cta">Enroll Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="card fade-in program-card" data-category="executive">
+                        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Digital Transformation" class="card-img-top">
+                        <div class="card-body">
+                            <span class="badge" style="background: var(--color-accent); color: white; margin-bottom: 10px;">Executive</span>
+                            <h4 class="card-title">Digital Transformation Leadership</h4>
+                            <p class="card-meta">6 months • Blended Format • Bi-weekly Sessions</p>
+                            <p class="card-text">Leading organizational digital transformation in the age of AI, automation, and emerging technologies.</p>
+                            <div class="mt-3">
+                                <strong style="color: var(--color-accent);">Key Features:</strong>
+                                <ul class="small text-muted mt-2">
+                                    <li>Hands-on technology labs</li>
+                                    <li>Industry expert panels</li>
+                                    <li>Digital strategy development</li>
+                                </ul>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center mt-4">
+                                <span class="text-muted small">Starting: February 2025</span>
+                                <a href="enroll.html?program=digital-transformation" class="card-cta">Enroll Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Professional Certificates -->
+    <section id="certificates" class="section" style="background: var(--color-gradient);">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 mb-5">
+                    <h2 class="fade-in">Professional Certificates</h2>
+                    <p class="lead fade-in text-muted">Industry-recognized certifications for career advancement</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card fade-in program-card" data-category="certificates">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Project Management" class="card-img-top">
+                        <div class="card-body">
+                            <span class="badge" style="background: #f39c12; color: white; margin-bottom: 10px;">Certificate</span>
+                            <h4 class="card-title">Project Management Professional</h4>
+                            <p class="card-meta">4 months • Online/Blended • PMI Aligned</p>
+                            <p class="card-text">Comprehensive project management certification aligned with PMI standards and best practices.</p>
+                            <div class="mt-3">
+                                <strong style="color: var(--color-accent);">Key Features:</strong>
+                                <ul class="small text-muted mt-2">
+                                    <li>PMP exam preparation</li>
+                                    <li>Real project simulations</li>
+                                    <li>Industry mentorship</li>
+                                </ul>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center mt-4">
+                                <span class="text-muted small">Next cohort: Jan 15</span>
+                                <a href="enroll.html?program=pmp-certification" class="card-cta">Enroll Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="card fade-in program-card" data-category="certificates">
+                        <img src="https://images.unsplash.com/photo-1432888622747-4eb9a8efeb07?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Digital Marketing" class="card-img-top">
+                        <div class="card-body">
+                            <span class="badge" style="background: #f39c12; color: white; margin-bottom: 10px;">Certificate</span>
+                            <h4 class="card-title">Digital Marketing Mastery</h4>
+                            <p class="card-meta">3 months • Online • Google Certified</p>
+                            <p class="card-text">Complete digital marketing certification covering SEO, SEM, social media, analytics, and conversion optimization.</p>
+                            <div class="mt-3">
+                                <strong style="color: var(--color-accent);">Key Features:</strong>
+                                <ul class="small text-muted mt-2">
+                                    <li>Live campaign management</li>
+                                    <li>Google Ads certification</li>
+                                    <li>Portfolio development</li>
+                                </ul>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center mt-4">
+                                <span class="text-muted small">Next cohort: Jan 22</span>
+                                <a href="enroll.html?program=digital-marketing" class="card-cta">Enroll Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="card fade-in program-card" data-category="certificates">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Data Analytics" class="card-img-top">
+                        <div class="card-body">
+                            <span class="badge" style="background: #f39c12; color: white; margin-bottom: 10px;">Certificate</span>
+                            <h4 class="card-title">Business Data Analytics</h4>
+                            <p class="card-meta">5 months • Blended • Hands-on Labs</p>
+                            <p class="card-text">Master data analysis, visualization, and business intelligence tools including Python, SQL, and Tableau.</p>
+                            <div class="mt-3">
+                                <strong style="color: var(--color-accent);">Key Features:</strong>
+                                <ul class="small text-muted mt-2">
+                                    <li>Python & SQL training</li>
+                                    <li>Tableau certification</li>
+                                    <li>Capstone analytics project</li>
+                                </ul>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center mt-4">
+                                <span class="text-muted small">Next cohort: Feb 5</span>
+                                <a href="enroll.html?program=data-analytics" class="card-cta">Enroll Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="card fade-in program-card" data-category="certificates">
+                        <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Financial Analysis" class="card-img-top">
+                        <div class="card-body">
+                            <span class="badge" style="background: #f39c12; color: white; margin-bottom: 10px;">Certificate</span>
+                            <h4 class="card-title">Financial Analysis & Modeling</h4>
+                            <p class="card-meta">4 months • Online • CFA Aligned</p>
+                            <p class="card-text">Advanced financial analysis, valuation, and modeling techniques for investment and business decisions.</p>
+                            <div class="mt-3">
+                                <strong style="color: var(--color-accent);">Key Features:</strong>
+                                <ul class="small text-muted mt-2">
+                                    <li>Excel & PowerBI mastery</li>
+                                    <li>Financial modeling templates</li>
+                                    <li>Case study analysis</li>
+                                </ul>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center mt-4">
+                                <span class="text-muted small">Next cohort: Feb 12</span>
+                                <a href="enroll.html?program=financial-analysis" class="card-cta">Enroll Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="card fade-in program-card" data-category="certificates">
+                        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="HR Management" class="card-img-top">
+                        <div class="card-body">
+                            <span class="badge" style="background: #f39c12; color: white; margin-bottom: 10px;">Certificate</span>
+                            <h4 class="card-title">Strategic Human Resources</h4>
+                            <p class="card-meta">3 months • Blended • SHRM Aligned</p>
+                            <p class="card-text">Modern HR practices including talent management, organizational development, and people analytics.</p>
+                            <div class="mt-3">
+                                <strong style="color: var(--color-accent);">Key Features:</strong>
+                                <ul class="small text-muted mt-2">
+                                    <li>SHRM certification prep</li>
+                                    <li>HR technology tools</li>
+                                    <li>Change management focus</li>
+                                </ul>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center mt-4">
+                                <span class="text-muted small">Next cohort: Jan 29</span>
+                                <a href="enroll.html?program=strategic-hr" class="card-cta">Enroll Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="card fade-in program-card" data-category="certificates">
+                        <img src="https://images.unsplash.com/photo-1556157382-97eda2d62296?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Supply Chain" class="card-img-top">
+                        <div class="card-body">
+                            <span class="badge" style="background: #f39c12; color: white; margin-bottom: 10px;">Certificate</span>
+                            <h4 class="card-title">Supply Chain Excellence</h4>
+                            <p class="card-meta">4 months • Blended • APICS Aligned</p>
+                            <p class="card-text">End-to-end supply chain management including procurement, logistics, and operations optimization.</p>
+                            <div class="mt-3">
+                                <strong style="color: var(--color-accent);">Key Features:</strong>
+                                <ul class="small text-muted mt-2">
+                                    <li>SCOR model framework</li>
+                                    <li>Digital supply chain tools</li>
+                                    <li>Industry site visits</li>
+                                </ul>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center mt-4">
+                                <span class="text-muted small">Next cohort: Mar 1</span>
+                                <a href="enroll.html?program=supply-chain" class="card-cta">Enroll Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Corporate Training -->
+    <section id="corporate" class="section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 mb-5">
+                    <h2 class="fade-in">Corporate Training Solutions</h2>
+                    <p class="lead fade-in text-muted">Customized training programs for organizational development</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card fade-in program-card" data-category="corporate">
+                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Leadership Development" class="card-img-top">
+                        <div class="card-body">
+                            <span class="badge" style="background: #e74c3c; color: white; margin-bottom: 10px;">Corporate</span>
+                            <h4 class="card-title">Leadership Development Program</h4>
+                            <p class="card-meta">6-12 months • On-site/Virtual • Customizable</p>
+                            <p class="card-text">Comprehensive leadership development for high-potential employees and emerging leaders.</p>
+                            <div class="mt-3">
+                                <strong style="color: var(--color-accent);">Key Features:</strong>
+                                <ul class="small text-muted mt-2">
+                                    <li>360-degree assessments</li>
+                                    <li>Executive coaching</li>
+                                    <li>Action learning projects</li>
+                                </ul>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center mt-4">
+                                <span class="text-muted small">Custom scheduling</span>
+                                <a href="contact.html?inquiry=leadership-corporate" class="card-cta">Request Quote</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="card fade-in program-card" data-category="corporate">
+                        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Digital Skills" class="card-img-top">
+                        <div class="card-body">
+                            <span class="badge" style="background: #e74c3c; color: white; margin-bottom: 10px;">Corporate</span>
+                            <h4 class="card-title">Digital Skills Transformation</h4>
+                            <p class="card-meta">3-6 months • Blended • Multi-track</p>
+                            <p class="card-text">Organization-wide digital skills development including AI, automation, and digital collaboration tools.</p>
+                            <div class="mt-3">
+                                <strong style="color: var(--color-accent);">Key Features:</strong>
+                                <ul class="small text-muted mt-2">
+                                    <li>Skills gap assessment</li>
+                                    <li>Multiple learning tracks</li>
+                                    <li>Progress tracking dashboard</li>
+                                </ul>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center mt-4">
+                                <span class="text-muted small">Custom scheduling</span>
+                                <a href="contact.html?inquiry=digital-corporate" class="card-cta">Request Quote</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="card fade-in program-card" data-category="corporate">
+                        <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Sales Excellence" class="card-img-top">
+                        <div class="card-body">
+                            <span class="badge" style="background: #e74c3c; color: white; margin-bottom: 10px;">Corporate</span>
+                            <h4 class="card-title">Sales Excellence Program</h4>
+                            <p class="card-meta">2-4 months • On-site • Results-focused</p>
+                            <p class="card-text">Comprehensive sales training covering modern selling techniques, CRM systems, and performance optimization.</p>
+                            <div class="mt-3">
+                                <strong style="color: var(--color-accent);">Key Features:</strong>
+                                <ul class="small text-muted mt-2">
+                                    <li>Role-playing workshops</li>
+                                    <li>CRM integration training</li>
+                                    <li>Performance metrics setup</li>
+                                </ul>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center mt-4">
+                                <span class="text-muted small">Custom scheduling</span>
+                                <a href="contact.html?inquiry=sales-corporate" class="card-cta">Request Quote</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Program Benefits -->
+    <section class="section" style="background: var(--color-headline); color: white;">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="text-center mb-5">
+                        <h2 class="fade-in" style="color: white;">Why Choose Our Programs?</h2>
+                        <p class="lead fade-in">Comprehensive benefits designed for maximum career impact</p>
+                    </div>
+                    <div class="row g-4">
+                        <div class="col-md-6 col-lg-3">
+                            <div class="text-center fade-in">
+                                <div style="font-size: 3rem; margin-bottom: 20px;">🎓</div>
+                                <h5 style="color: white;">International Recognition</h5>
+                                <p>Globally recognized qualifications that enhance your professional credibility worldwide.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-3">
+                            <div class="text-center fade-in">
+                                <div style="font-size: 3rem; margin-bottom: 20px;">👥</div>
+                                <h5 style="color: white;">Expert Faculty</h5>
+                                <p>Learn from industry leaders, practicing professionals, and renowned academic experts.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-3">
+                            <div class="text-center fade-in">
+                                <div style="font-size: 3rem; margin-bottom: 20px;">🔄</div>
+                                <h5 style="color: white;">Flexible Learning</h5>
+                                <p>Multiple formats including online, blended, and executive programs to fit your schedule.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-3">
+                            <div class="text-center fade-in">
+                                <div style="font-size: 3rem; margin-bottom: 20px;">📈</div>
+                                <h5 style="color: white;">Career Support</h5>
+                                <p>Comprehensive career services including coaching, networking, and job placement assistance.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="section">
+        <div class="container">
+            <div class="row justify-content-center text-center">
+                <div class="col-lg-8">
+                    <h3 class="fade-in">Ready to Advance Your Career?</h3>
+                    <p class="fade-in mb-4">Join thousands of professionals who have transformed their careers through our programs.</p>
+                    <div class="fade-in">
+                        <a href="enroll.html" class="btn btn-primary btn-lg me-3">Start Enrollment</a>
+                        <a href="contact.html" class="btn btn-secondary btn-lg">Request Information</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer style="background: var(--color-surface); padding: 60px 0 30px; border-top: 1px solid #eee;">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <img src="assets/images/Basewoodlogo.png" alt="Basewood Consults" style="height: 40px; margin-bottom: 20px;">
+                    <p class="text-muted">Developing leaders for the future of work through world-class professional education

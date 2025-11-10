@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News & Insights - Basewood Consults Uganda Limited</title>
+    <meta name="description" content="Stay updated with the latest insights, research, and thought leadership from Basewood Consults on executive education and professional development.">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/global.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+</head>
+<body>
+<!-- Updated Header & Navigation -->
+<header class="header">
+    <div class="container">
+        <nav class="nav">
+            <div class="logo">
+                <img src="assets/images/logo.jpg" alt="Basewood Consults Uganda Limited">
+            </div>
+            <ul class="menu d-none d-lg-flex">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="qualifications.html">Qualifications</a></li>
+                <li><a href="news.html">News & Insights</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="enroll.html" class="btn btn-primary btn-sm">Enroll Now</a></li>
+            </ul>
+            <button id="menu-toggle" class="d-lg-none" type="button" aria-label="Toggle navigation">
+                <!-- Hamburger icon will be inserted by JavaScript -->
+            </button>
+        </nav>
+    </div>
+</header>
+
+<!-- Mobile Menu -->
+<div id="mobile-menu" class="d-lg-none">
+    <div class="container">
+        <a href="index.html" class="mobile-menu-link">Home</a>
+        <a href="about.html" class="mobile-menu-link">About</a>
+        <a href="qualifications.html" class="mobile-menu-link">Qualifications</a>
+        <a href="news.html" class="mobile-menu-link">News & Insights</a>
+        <a href="events.html" class="mobile-menu-link">Events</a>
+        <a href="contact.html" class="mobile-menu-link">Contact</a>
+        <a href="enroll.html" class="btn btn-primary">Enroll Now</a>
+    </div>
+</div>
+
+    <!-- Page Header -->
+    <section class="section-sm" style="background: var(--color-gradient); padding-top: 120px;">
+        <div class="container">
+            <div class="row justify-content-center text-center">
+                <div class="col-lg-8">
+                    <h1 class="fade-in">News & Insights</h1>
+                    <p class="lead fade-in text-muted">Expert perspectives on leadership, education, and the future of work</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Category Filter -->
+    <section class="section-sm">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="text-center mb-4">
+                        <div class="btn-group" role="group" aria-label="Article categories">
+                            <button type="button" class="btn btn-outline-primary active" data-filter="all">All Articles</button>
+                            <button type="button" class="btn btn-outline-primary" data-filter="leadership">Leadership</button>
+                            <button type="button" class="btn btn-outline-primary" data-filter="education">Education</button>
+                            <button type="button" class="btn btn-outline-primary" data-filter="research">Research</button>
+                            <button type="button" class="btn btn-outline-primary" data-filter="trends">Industry Trends</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Article -->
+    <section class="section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="card fade-in" style="overflow: hidden;">
+                        <div class="row g-0">
+                            <div class="col-md-6">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Featured Article" style="width: 100%; height: 300px; object-fit: cover;">
+                            </div>
+                            <div class="col-md-6">
+                                <div class="card-body" style="padding: 40px;">
+                                    <span class="badge" style="background: var(--color-accent); color: white; margin-bottom: 15px;">Featured</span>
+                                    <h3 class="card-title">The Future of Executive Education in a Digital World</h3>
+                                    <p class="card-meta text-muted">November 8, 2024 • Dr. Michael Basewood</p>
+                                    <p class="card-text">As digital transformation reshapes industries, executive education must evolve to prepare leaders for the challenges ahead. This comprehensive analysis explores emerging trends...</p>
+                                    <a href="#" class="btn btn-primary">Read Full Article</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest Articles -->
+    <section class="section" style="background: var(--color-surface);">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 mb-5">
+                    <h2 class="fade-in">Latest Insights</h2>
+                    <p class="lead fade-in text-muted">Stay informed with our latest research and thought leadership</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <article class="card fade-in article-card" data-category="leadership">
+                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Leadership Article" class="card-img-top">
+                        <div class="card-body">
+                            <span class="badge" style="background: #3498db; color: white; margin-bottom: 10px;">Leadership</span>
+                            <h4 class="card-title">Adaptive Leadership in Times of Uncertainty</h4>
+                            <p class="card-meta">November 5, 2024 • Prof. Grace Nalubega • 8 min read</p>
+                            <p class="card-text">Exploring how leaders can develop adaptive capabilities to navigate uncertainty and drive organizational resilience in volatile business environments.</p>
+                            <a href="#" class="card-cta">Read More</a>
+                        </div>
+                    </article>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <article class="card fade-in article-card" data-category="education">
+                        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Education Article" class="card-img-top">
+                        <div class="card-body">
+                            <span class="badge" style="background: #e74c3c; color: white; margin-bottom: 10px;">Education</span>
+                            <h4 class="card-title">Micro-Learning: The Future of Professional Development</h4>
+                            <p class="card-meta">November 2, 2024 • James Ochieng • 6 min read</p>
+                            <p class="card-text">How bite-sized learning modules are revolutionizing professional education and improving knowledge retention rates among busy executives.</p>
+                            <a href="#" class="card-cta">Read More</a>
+                        </div>
+                    </article>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <article class="card fade-in article-card" data-category="research">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Research Article" class="card-img-top">
+                        <div class="card-body">
+                            <span class="badge" style="background: #f39c12; color: white; margin-bottom: 10px;">Research</span>
+                            <h4 class="card-title">Skills Gap Analysis: East Africa's Executive Landscape</h4>
+                            <p class="card-meta">October 28, 2024 • Research Team • 12 min read</p>
+                            <p class="card-text">Comprehensive research findings on the critical skills gaps facing executives in East Africa and strategic recommendations for addressing them.</p>
+                            <a href="#" class="card-cta">Read More</a>
+                        </div>
+                    </article>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <article class="card fade-in article-card" data-category="trends">
+                        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Trends Article" class="card-img-top">
+                        <div class="card-body">
+                            <span class="badge" style="background: #9b59b6; color: white; margin-bottom: 10px;">Industry Trends</span>
+                            <h4 class="card-title">AI and the Transformation of HR Practices</h4>
+                            <p class="card-meta">October 25, 2024 • Dr. Sarah Nakamya • 10 min read</p>
+                            <p class="card-text">Examining how artificial intelligence is reshaping human resources practices and what it means for HR professionals and organizational leaders.</p>
+                            <a href="#" class="card-cta">Read More</a>
+                        </div>
+                    </article>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <article class="card fade-in article-card" data-category="leadership">
+                        <img src="https://images.unsplash.com/photo-1556157382-97eda2d62296?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Leadership Article" class="card-img-top">
+                        <div class="card-body">
+                            <span class="badge" style="background: #3498db; color: white; margin-bottom: 10px;">Leadership</span>
+                            <h4 class="card-title">Building Inclusive Leadership in African Organizations</h4>
+                            <p class="card-meta">October 22, 2024 • Prof. Grace Nalubega • 9 min read</p>
+                            <p class="card-text">Strategies for developing inclusive leadership capabilities that harness diversity and drive innovation in African business contexts.</p>
+                            <a href="#" class="card-cta">Read More</a>
+                        </div>
+                    </article>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <article class="card fade-in article-card" data-category="education">
+                        <img src="https://images.unsplash.com/photo-1432888622747-4eb9a8efeb07?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Education Article" class="card-img-top">
+                        <div class="card-body">
+                            <span class="badge" style="background: #e74c3c; color: white; margin-bottom: 10px;">Education</span>
+                            <h4 class="card-title">Digital Transformation in Executive Education</h4>
+                            <p class="card-meta">October 18, 2024 • James Ochieng • 7 min read</p>
+                            <p class="card-text">How educational institutions are leveraging technology to enhance learning experiences and outcomes for executive education programs.</p>
+                            <a href="#" class="card-cta">Read More</a>
+                        </div>
+                    </article>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <article class="card fade-in article-card" data-category="research">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Research Article" class="card-img-top">
+                        <div class="card-body">
+                            <span class="badge" style="background: #f39c12; color: white; margin-bottom: 10px;">Research</span>
+                            <h4 class="card-title">ROI of Executive Education: A Comprehensive Study</h4>
+                            <p class="card-meta">October 15, 2024 • Research Team • 15 min read</p>
+                            <p class="card-text">Data-driven analysis of the return on investment for executive education programs and their impact on career advancement and organizational performance.</p>
+                            <a href="#" class="card-cta">Read More</a>
+                        </div>
+                    </article>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <article class="card fade-in article-card" data-category="trends">
+                        <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Trends Article" class="card-img-top">
+                        <div class="card-body">
+                            <span class="badge" style="background: #9b59b6; color: white; margin-bottom: 10px;">Industry Trends</span>
+                            <h4 class="card-title">Sustainable Business Practices in East Africa</h4>
+                            <p class="card-meta">October 12, 2024 • Dr. Michael Basewood • 11 min read</p>
+                            <p class="card-text">Emerging trends in sustainable business practices and how East African leaders are driving environmental and social responsibility initiatives.</p>
+                            <a href="#" class="card-cta">Read More</a>
+                        </div>
+                    </article>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <article class="card fade-in article-card" data-category="leadership">
+                        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Leadership Article" class="card-img-top">
+                        <div class="card-body">
+                            <span class="badge" style="background: #3498db; color: white; margin-bottom: 10px;">Leadership</span>
+                            <h4 class="card-title">Cross-Cultural Leadership in Global Markets</h4>
+                            <p class="card-meta">October 8, 2024 • Prof. Grace Nalubega • 8 min read</p>
+                            <p class="card-text">Essential skills and strategies for leaders operating across diverse cultural contexts in today's interconnected global marketplace.</p>
+                            <a href="#" class="card-cta">Read More</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+            
+            <!-- Load More Button -->
+            <div class="text-center mt-5">
+                <button class="btn btn-outline-primary btn-lg" id="load-more">Load More Articles</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Subscription -->
+    <section class="section" style="background: var(--color-headline); color: white;">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-6 text-center">
+                    <h3 class="fade-in" style="color: white;">Stay Informed with Our Newsletter</h3>
+                    <p class="fade-in mb-4">Get the latest insights, research findings, and thought leadership delivered directly to your inbox.</p>
+                    <form class="fade-in" style="display: flex; gap: 10px; max-width: 400px; margin: 0 auto;">
+                        <input type="email" class="form-input" placeholder="Enter your email" style="flex: 1;" required>
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                    <p class="small mt-3 fade-in">Join 5,000+ professionals who trust our insights. Unsubscribe anytime.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research & Reports Section -->
+    <section class="section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 text-center mb-5">
+                    <h2 class="fade-in">Research & Reports</h2>
+                    <p class="lead fade-in text-muted">In-depth analysis and comprehensive research publications</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card fade-in">
+                        <div class="card-body text-center" style="padding: 40px 30px;">
+                            <div style="font-size: 3rem; color: var(--color-accent); margin-bottom: 20px;">📊</div>
+                            <h5>Executive Leadership Report 2024</h5>
+                            <p class="text-muted">Comprehensive analysis of leadership trends and challenges in East Africa.</p>
+                            <a href="#" class="btn btn-outline-primary">Download PDF</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card fade-in">
+                        <div class="card-body text-center" style="padding: 40px 30px;">
+                            <div style="font-size: 3rem; color: var(--color-accent); margin-bottom: 20px;">📈</div>
+                            <h5>Skills Gap White Paper</h5>
+                            <p class="text-muted">Strategic insights into addressing critical skills shortages in key industries.</p>
+                            <a href="#" class="btn btn-outline-primary">Download PDF</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card fade-in">
+                        <div class="card-body text-center" style="padding: 40px 30px;">
+                            <div style="font-size: 3rem; color: var(--color-accent); margin-bottom: 20px;">🎯</div>
+                            <h5>Future of Work Study</h5>
+                            <p class="text-muted">Forward-looking research on workforce transformation and preparation strategies.</p>
+                            <a href="#" class="btn btn-outline-primary">Download PDF</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer style="background: var(--color-surface); padding: 60px 0 30px; border-top: 1px solid #eee;">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <img src="assets/images/Basewoodlogo.png" alt="Basewood Consults" style="height: 40px; margin-bottom: 20px;">
+                    <p class="text-muted">Developing leaders for the future of work through world-class professional education and training.</p>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <h5>Quick Links</h5>
+                    <ul style="list-style: none; padding: 0;">
+                        <li><a href="about.html" class="text-muted">About Us</a></li>
+                        <li><a href="qualifications.html" class="text-muted">Programs</a></li>
+                        <li><a href="events.html" class="text-muted">Events</a></li>
+                        <li><a href="contact.html" class="text-muted">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <h5>Programs</h5>
+                    <ul style="list-style: none; padding: 0;">
+                        <li><a href="qualifications.html#executive" class="text-muted">Executive Education</a></li>
+                        <li><a href="qualifications.html#certificates" class="text-muted">Professional Certificates</a></li>
+                        <li><a href="qualifications.html#corporate" class="text-muted">Corporate Training</a></li>
+                    </ul>
+                </div>
+                <!-- Continuing from where we left off in the footer -->
+                <div class="col-md-6 col-lg-3">
+                    <h5>Contact Info</h5>
+                    <p class="text-muted">
+                        <strong>Phone:</strong> +256 772 509 108<br>
+                        <strong>Email:</strong> info@basewoodconsults.com<br>
+                        <strong>Address:</strong> Kampala, Uganda
+                    </p>
+                </div>
+            </div>
+            <hr style="margin: 40px 0 20px;">
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="text-muted mb-0">&copy; 2024 Basewood Consults Uganda Limited. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="text-muted me-3">Privacy Policy</a>
+                    <a href="#" class="text-muted">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Widgets -->
+    <div class="float-area">
+        <button id="chatbot-btn" class="float-btn chatbot" aria-label="AI Assistant" title="Chat with our AI Assistant">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2C6.48 2 2 6.48 2 12c0 1.54.36 2.98.97 4.29L1 23l6.71-1.97C9.02 21.64 10.46 22 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2zm-1 15h-2v-2h2v2zm0-4h-2V9h2v4z"/>
+            </svg>
+        </button>
+        <button id="whatsapp-btn" class="float-btn whatsapp" aria-label="WhatsApp Contact" title="Contact us on WhatsApp">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.891 3.688"/>
+            </svg>
+        </button>
+        <button id="enroll-btn" class="float-btn enroll" aria-label="Enroll Now" title="Start your enrollment">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M19 3h-4.18C14.4 1.84 13.3 1 12 1c-1.3 0-2.4.84-2.82 2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 0c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zm-2 14l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/>
+            </svg>
+        </button>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="assets/js/global.js"></script>
+    
+    <!-- News Page JavaScript -->
+    <script>
+        // Article filtering functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterBtns = document.querySelectorAll('[data-filter]');
+            const articles = document.querySelectorAll('.article-card');
+            
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const filter = this.getAttribute('data-filter');
+                    
+                    // Update active button
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    // Filter articles
+                    articles.forEach(article => {
+                        if (filter === 'all' || article.getAttribute('data-category') === filter) {
+                            article.style.display = 'block';
+                            article.classList.add('fade-in');
+                        } else {
+                            article.style.display = 'none';
+                        }
+                    });
+                });
+            });
+            
+            // Load more functionality
+            let currentPage = 1;
+            const articlesPerPage = 9;
+            
+            document.getElementById('load-more').addEventListener('click', function() {
+                // Simulate loading more articles
+                currentPage++;
+                
+                // Show loading state
+                this.textContent = 'Loading...';
+                this.disabled = true;
+                
+                setTimeout(() => {
+                    // Reset button state
+                    this.textContent = 'Load More Articles';
+                    this.disabled = false;
+                    
+                    // Show notification
+                    utils.showNotification('More articles loaded successfully!', 'success');
+                    
+                    // In a real application, you would fetch more articles from your API
+                    console.log('Loading page', currentPage);
+                }, 1500);
+            });
+            
+            // Newsletter subscription
+            const newsletterForm = document.querySelector('form');
+            newsletterForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                const email = this.querySelector('input[type="email"]').value;
+                
+                if (email) {
+                    utils.showNotification('Successfully subscribed to our newsletter!', 'success');
+                    this.reset();
+                } else {
+                    utils.showNotification('Please enter a valid email address', 'error');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
+                    
